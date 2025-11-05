@@ -1,5 +1,6 @@
-# dados-atletas
-Projeto de certificação 2 – Dados dos atletas
+# Título do Projeto
+
+Projeto de Certificação 2 – Dados dos Atletas
 
 Este projeto foi desenvolvido como parte da certificação em Lógica de Programação com JavaScript.
 
@@ -199,3 +200,5 @@ Com ele, é possível compreender melhor como estruturar um código limpo, reuti
 Nome: [Jones de Brito]  
 Data: Novembro de 2025  
 Projeto de certificação 2 – Dados dos atletas - DEVstart
+
+
